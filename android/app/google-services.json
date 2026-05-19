@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262505209687",
+    "project_id": "aurela-fashion-app",
+    "storage_bucket": "aurela-fashion-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262505209687:android:4b0adbf0779bae9ea6e812",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_mid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnag8eE4spvFxeVIjX3umDf8x-AyLNWug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
